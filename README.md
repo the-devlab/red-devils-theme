@@ -55,6 +55,11 @@ powershell -File scripts/make-blackout.ps1
 
 Spotted something that looks off in your language? Open an issue with a screenshot.
 
+## More from The DevLab
+
+- [Scrollback for Claude Code](https://marketplace.visualstudio.com/items?itemName=thedevlab.scrollback-for-claude-code): re-read a Claude Code session while Claude is still working, and bookmark the exchanges you want to keep.
+- [Los Blancos Theme](https://marketplace.visualstudio.com/items?itemName=thedevlab.los-blancos-theme): a crisp white theme in blue, gold and red, with Navy and Blackout dark variants.
+
 ## License
 
 MIT
